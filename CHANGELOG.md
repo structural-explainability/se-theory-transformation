@@ -11,6 +11,19 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Changed
+
+- Standing rules moved from `DOUBTS.md` (Register 3, entries marked
+  STANDING RULES) to a new `DECISIONS.md`, following the SE Research Doubts
+  Standard: doubts record open questions, decisions record standing rules.
+  Entries are renumbered `SR-001` onward; their text is unchanged, with
+  Concern, Current Knowledge, and Standing Rules headed Context, Basis, and
+  Rules. `DOUBTS.md` Register 3 now points to `DECISIONS.md`.
+
+### Fixed
+
+- `docs/en/index.md`: removed a stray line from the documentation links.
+
 ### Planned
 
 - Investigate sequence-level required net-change conditions.

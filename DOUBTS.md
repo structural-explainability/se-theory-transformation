@@ -1,8 +1,9 @@
 # Research Doubts and Open Questions
 
 This document records the current research assessment,
-known limitations, unresolved questions, and safeguards
-against overclaiming for this theory.
+known limitations, and unresolved questions for this theory.
+Standing rules against overclaiming are recorded in
+[DECISIONS.md](./DECISIONS.md).
 
 For the three research criteria, doubt classifications,
 status definitions, and procedures, see the
@@ -112,27 +113,10 @@ whether its assumptions are satisfied.
 These questions concern the connection
 between a formal theorem and the scientific claim made about it.
 A theorem may be correct while its informal interpretation is too strong.
-Some of these doubts are addressed by permanent documentation
-rules rather than additional proofs.
+Concerns addressed by permanent documentation rules
+rather than additional proofs are recorded as standing rules in
+[DECISIONS.md](./DECISIONS.md).
 
-### UC-001. (STANDING RULES) Footprints Are Not Net Effects
-
-#### Research criterion
-
-Scientific Adequacy
-
-#### Concern
-
-A reader might read a footprint as what a step changes, or inverse-like coherence as restoration.
-
-#### Current Knowledge
-
-Touched dimensions are kept distinct from net change.
-The restoration conditions do not show that any operator pair restores anything.
-
-#### Standing Rules
-
-1. Describe a footprint as an upper bound on what a step may change.
-2. Do not present inverse-like coherence as restoration.
+**None currently identified.**
 
 <!-- markdownlint-enable MD024 -->

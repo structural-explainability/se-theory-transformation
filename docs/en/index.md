@@ -14,7 +14,6 @@ predicates, assumptions, theorems, and proof obligations.
 - [GitHub Repository](https://github.com/structural-explainability/se-theory-transformation)
 - [Transformation Vocabulary](vocab.md)
 - [Effect Semantics](theory/effects.md)
-structural-explainability
 - [Research Doubts and Open Questions](https://github.com/structural-explainability/se-theory-transformation/blob/main/DOUBTS.md)
 - [Research Decisions](https://github.com/structural-explainability/se-theory-transformation/blob/main/DECISIONS.md)
 
