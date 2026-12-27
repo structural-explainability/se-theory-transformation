@@ -1,0 +1,49 @@
+# ============================================================
+# reference/leanguish.toml
+# ============================================================
+# Introduction and starting points for the Leanguish pages.
+#
+# WHY: Say what motivates this repository and which names to read first.
+# REQ: Names MUST be full Lean names that the reference tables list.
+# OBS: Descriptions, readings, and dependencies come from their own sources.
+#      Do not repeat them here.
+# OBS: This file is optional, and so is each entry.
+
+schema = "se-leanguish"
+schema_version = "0.1.0"
+
+# === Introduction ===
+
+[overview]
+# Plain text. A blank line starts a new paragraph.
+introduction = """
+Objects and systems change in different ways, including the addition,
+removal, replacement, and rearrangement of their constituent parts. When a
+100-piece jigsaw puzzle loses a piece, its composition changes, but whether
+it becomes a different puzzle is a separate question.
+
+Transformation theory formalizes different kinds of change, the properties
+that each may or must affect, and selected relationships among
+transformations. It provides a foundation for investigating changes
+independently of judgments about whether identity is preserved.
+"""
+
+# === Reading Order ===
+
+[reading]
+# A few names to read first, in order.
+start = [
+    "SE.Transformation.OperatorCode",
+    "SE.Transformation.Dimension",
+    "SE.Transformation.footprint",
+    "SE.Transformation.requirements",
+    "SE.Transformation.StateModel",
+    "SE.Transformation.StateModel.step_preserves",
+    "SE.Transformation.StateModel.step_breaks",
+]
+
+# Other names that deserve emphasis.
+highlight = [
+    "SE.Transformation.maximalModel_breaks_agreementOn_iff",
+    "SE.Transformation.sequenceFootprintUpperBound_not_net_change",
+]
