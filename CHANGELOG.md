@@ -11,26 +11,6 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
-### Added
-
-- Leanguish pages on the documentation site, one for each Lean file,
-  updated after every push.
-- Introduction and recommended starting points for the Leanguish pages,
-  in `reference/leanguish.toml`.
-
-### Changed
-
-- Standing rules moved from `DOUBTS.md` (Register 3, entries marked
-  STANDING RULES) to a new `DECISIONS.md`, following the SE Research Doubts
-  Standard: doubts record open questions, decisions record standing rules.
-  Entries are renumbered `SR-001` onward; their text is unchanged, with
-  Concern, Current Knowledge, and Standing Rules headed Context, Basis, and
-  Rules. `DOUBTS.md` Register 3 now points to `DECISIONS.md`.
-
-### Fixed
-
-- `docs/en/index.md`: removed a stray line from the documentation links.
-
 ### Planned
 
 - Investigate sequence-level required net-change conditions.
@@ -64,6 +44,38 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   Any resulting law should distinguish conservative may-change footprints
   from required-change clauses and should be proved only
   at the strength justified by the semantics.
+
+---
+
+## [0.7.0] - 2026-12-29
+
+### Added
+
+- Leanguish pages on the documentation site, one for each Lean file,
+  updated after every push.
+- Introduction and recommended starting points for the Leanguish pages,
+  in `reference/leanguish.toml`.
+
+### Changed
+
+- Standing rules moved from `DOUBTS.md` (Register 3, entries marked
+  STANDING RULES) to a new `DECISIONS.md`, following the SE Research Doubts
+  Standard: doubts record open questions, decisions record standing rules.
+  Entries are renumbered `SR-001` onward; their text is unchanged, with
+  Concern, Current Knowledge, and Standing Rules headed Context, Basis, and
+  Rules. `DOUBTS.md` Register 3 now points to `DECISIONS.md`.
+- Updated Lean to v4.37.1 in the library and `lint/`, with Batteries v4.37.0
+  in `lint/`. Batteries has no v4.37.1 tag.
+- The lint driver imports `Batteries.Linter` in place of the deprecated
+  `Batteries.Tactic.Lint`, and no longer has a `module` header, which hid
+  theorem proofs from the linters. The list of linters is unchanged. One of
+  them, `unusedHavesSuffices`, finds nothing at present, because Batteries has
+  turned its test off.
+- Updated the shared project files with `pup-up`.
+
+### Fixed
+
+- `docs/en/index.md`: removed a stray line from the documentation links.
 
 ---
 
@@ -534,7 +546,8 @@ git push origin :refs/tags/vX.Y.Z
 
 ## Links
 
-[Unreleased]: https://github.com/structural-explainability/se-theory-transformation/compare/v0.6.1...HEAD
+[Unreleased]: https://github.com/structural-explainability/se-theory-transformation/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/structural-explainability/se-theory-transformation/releases/tag/v0.7.0
 [0.6.1]: https://github.com/structural-explainability/se-theory-transformation/releases/tag/v0.6.1
 [0.6.0]: https://github.com/structural-explainability/se-theory-transformation/releases/tag/v0.6.0
 [0.5.1]: https://github.com/structural-explainability/se-theory-transformation/releases/tag/v0.5.1
